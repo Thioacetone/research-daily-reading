@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-16T16:18:01.595164+08:00",
-  "today": "2026-12-16",
+  "checked_at": "2026-12-17T03:09:01.632427+08:00",
+  "today": "2026-12-17",
   "today_ready": false,
   "published_now": [],
   "next_pending": {
-    "day": "2026-12-16",
+    "day": "2026-12-17",
     "run": "true",
     "generate": "true",
     "lanes": "[\"cadd-aidd\", \"drug-discovery\", \"neuropharmacology\", \"interdisciplinary\"]",
